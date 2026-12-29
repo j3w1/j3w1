@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" width="1080" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">From a goal to released software</title>
+  <desc id="desc">You give os a goal. Through pod, agents take it to released software. The design system is theme. The gateway is ce-edge.</desc>
+  <rect width="360" height="88" fill="#000000"/>
+  <path d="M.5.5h359v87H.5zM.5 48.5h359M184.5 48.5v39" fill="none" stroke="#482b2b"/>
+  <g font-family="'Hack Nerd Font', 'Hack Nerd Font Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="middle">
+    <g fill="#f4eeee" font-weight="700">
+      <text x="28" y="29">You</text>
+      <text x="88" y="29">os</text>
+      <text x="148" y="29">pod</text>
+      <text x="224" y="29">agents</text>
+      <text x="312" y="21">released</text>
+      <text x="312" y="37">software</text>
+    </g>
+    <g stroke="#f73f35" fill="none" stroke-width="1">
+      <path d="M48 24.5h20m-5-5 5 5-5 5M108 24.5h20m-5-5 5 5-5 5M170 24.5h20m-5-5 5 5-5 5M256 24.5h16m-5-5 5 5-5 5"/>
+    </g>
+    <g text-anchor="start" fill="#e99499">
+      <text x="10" y="73"><tspan font-weight="700" fill="#ffa2a7">theme</tspan> · Design system</text>
+      <text x="206" y="73"><tspan font-weight="700" fill="#ffa2a7">ce-edge</tspan> · Gateway</text>
+    </g>
+  </g>
+</svg>

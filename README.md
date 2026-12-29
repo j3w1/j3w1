@@ -1,25 +1,26 @@
-<div align="center">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile.svg">
+    <img src="assets/profile.svg" width="100%" alt="j3w1 · Writer and software engineer. A terminal branches into three agent sessions that join again.">
+  </picture>
+</p>
 
-# `j3w1`
+I build systems where coding agents plan, build, review and ship software, and the design system they use.
 
-**Software engineer. I build agent orchestration on Orca, design systems, and the software behind a retail business.**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/delivery.svg">
+    <img src="assets/delivery.svg" width="100%" alt="You give os a goal. Through pod, agents take it to released software. theme provides the design system and ce-edge is the gateway.">
+  </picture>
+</p>
 
-<a href="https://j3w1.github.io/">Website</a> · <a href="https://j3w1.github.io/projects/">Projects</a> · <a href="https://j3w1.github.io/about/">Writing &amp; about</a>
+## Projects
 
-</div>
+- **[os](https://github.com/j3w1/os)** guides you and your coding agents from a request to a reviewed release. [Guide](https://j3w1.github.io/os/)
+- **[pod](https://github.com/j3w1/pod)** lets one Codex or Claude Code session coordinate agents in [Orca](https://orca.dev/).
+- **[theme](https://github.com/j3w1/theme)** is my Vue UI kit with design tokens and app themes. [Docs](https://j3w1.github.io/theme/)
+- **[ce-edge](https://github.com/j3w1/ce-edge)** is a gateway for temporary previews, public sites and private services.
 
-## Building now
+For **Casa Elida**, I build [ce-theme](https://github.com/j3w1/ce-theme), its design system, and [ce-signage](https://github.com/j3w1/ce-signage) for checkout screens.
 
-- <a href="https://github.com/j3w1/pod"><code>pod</code></a>: turns one Orca coding session into the coordinator of a pod of agents, with issue-first work, reviewed delivery, model routing and quota-aware fallbacks.
-- <code>dev-casaelida</code> (private): the rebuild kit for my dev box and edge server, where Orca and Pod agents plan, build, review and release the code, watched live from a web Workboard. A Director and leads orchestrate coordinators and workers across Claude, Codex and Gemini.
-- <a href="https://github.com/j3w1/theme"><code>theme</code></a>: the j3w1 design system: accessible tokens, components, ports and machine-readable exports.
-- For Casa Elida, the business this all serves: <a href="https://github.com/j3w1/ce-theme"><code>ce-theme</code></a>, its design system, and <a href="https://github.com/j3w1/ce-signage"><code>CE Signage</code></a>, digital signage for its cashier PCs.
-
-## Also public
-
-- <a href="https://github.com/j3w1/j3w1zsh"><code>j3w1zsh</code></a>: a portable, resumable workstation setup for Arch Linux, Arch WSL 2 and Termux.
-- <a href="https://github.com/j3w1/j3w1.github.io"><code>j3w1.github.io</code></a>: a dependency-free personal site, writing archive and project index.
-
-## Working with
-
-`Orca` · `Agent orchestration` · `Python` · `TypeScript` · `JavaScript` · `Laravel` · `Vue` · `PowerShell` · `Shell` · `Systems design` · `Design systems` · `GitHub automation` · `CI/CD` · `Testing & verification` · `Arch Linux` · `WSL` · `Termux`
+[Website](https://j3w1.github.io/) · [Projects](https://j3w1.github.io/#projects) · [Writing](https://j3w1.github.io/writing/)
